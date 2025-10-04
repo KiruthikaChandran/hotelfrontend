@@ -1,0 +1,44 @@
+/* src/components/VillasPage.css */
+
+.villas-container {
+  background-color: aquamarine; /* ✅ Put your background image in src/assets */
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.tagline {
+  text-align: center;
+  padding: 10px ;
+  color: black;
+  font-weight: bold;
+  font-size: 1.5rem;
+  font-family: cursive;
+}
+
+.hotel-list-section {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.hotel-list-wrapper {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+
+}
+
+.villas-footer {
+  background-color: rgba(132, 209, 242, 0.8);
+  text-align: center;
+  padding:  10px;
+  font-weight: bold;
+  font-size: 1rem;
+  color: black;
+  font-family: cursive;
+}
